@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amit Shelke - Portfolio</title>
+    <meta name="description" content="Amit Shelke's personal portfolio website - Final Year B.E Computer Engineering Student | Aspiring Backend Developer">
+    <meta name="keywords" content="Amit Shelke, portfolio, backend developer, computer engineering, Pune, AWS, Node.js, Python">
+    <meta name="author" content="Amit Shelke">
+    
+    <!-- TailwindCSS CDN -->
+    <script src="https://cdn.tailwindcss.com?plugins=forms,typography,aspect-ratio,line-clamp"></script>
+    
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- EmailJS for contact form -->
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-slate-900 text-gray-100 font-['Inter'] page-load">
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full bg-slate-900/95 backdrop-blur-md z-50 shadow-sm border-b border-slate-700">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex-shrink-0">
+                    <h1 class="text-xl font-bold text-gray-100">Amit Shelke</h1>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-4">
+                        <a href="#home" class="nav-link">Home</a>
+                        <a href="#about" class="nav-link">About</a>
+                        <a href="#education" class="nav-link">Education</a>
+                        <a href="#skills" class="nav-link">Skills</a>
+                        <a href="#projects" class="nav-link">Projects</a>
+                        <a href="#achievements" class="nav-link">Achievements</a>
+                        <a href="#contact" class="nav-link">Contact</a>
+                    </div>
+                </div>
+                <div class="md:hidden">
+                    <button id="mobile-menu-button" class="text-gray-300 hover:text-gray-100">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-slate-800 border-t border-slate-700">
+            <div class="px-2 pt-2 pb-3 space-y-1">
+                <a href="#home" class="mobile-nav-link">Home</a>
+                <a href="#about" class="mobile-nav-link">About</a>
+                <a href="#education" class="mobile-nav-link">Education</a>
+                <a href="#skills" class="mobile-nav-link">Skills</a>
+                <a href="#projects" class="mobile-nav-link">Projects</a>
+                <a href="#achievements" class="mobile-nav-link">Achievements</a>
+                <a href="#contact" class="mobile-nav-link">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="min-h-screen flex items-center justify-center bg-gradient-to-br from-slate-900 to-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <div class="mb-8">
+                <img src="Profile.png" alt="Amit Shelke" class="w-32 h-32 rounded-full mx-auto mb-6 border-4 border-sky-400 shadow-lg object-cover fade-in-scale float-animation">
+            </div>
+            <h1 class="text-4xl md:text-6xl font-bold text-gray-100 mb-4 slide-in-top">
+                Hi, I'm Amit Shelke
+            </h1>
+            <p class="text-xl md:text-2xl text-gray-300 mb-8 max-w-3xl mx-auto fade-in-up stagger-1">
+                Final Year B.E Computer Engineering Student | Aspiring Backend Developer
+            </p>
+            <p class="text-lg text-gray-400 mb-8 max-w-2xl mx-auto fade-in-up stagger-2">
+                Passionate about building scalable systems, cloud technologies, and creating efficient backend solutions
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center fade-in-up stagger-3">
+                <a href="#projects" class="btn-primary">
+                    <i class="fas fa-code mr-2"></i>
+                    View My Projects
+                </a>
+                <a href="#contact" class="btn-secondary">
+                    <i class="fas fa-envelope mr-2"></i>
+                    Get In Touch
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-100 mb-4">About Me</h2>
+                <div class="w-24 h-1 bg-sky-400 mx-auto"></div>
+            </div>
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="fade-in-left">
+                    <h3 class="text-2xl font-semibold text-gray-100 mb-6">Who I Am</h3>
+                    <p class="text-gray-300 mb-6 leading-relaxed">
+                        I'm a final year Computer Engineering student at Dr. D. Y. Patil Institute of Technology, Pune, 
+                        with a strong passion for backend development and scalable systems. My journey in technology 
+                        has been driven by curiosity and a desire to build robust, efficient solutions.
+                    </p>
+                    <p class="text-gray-300 mb-6 leading-relaxed">
+                        I specialize in backend technologies, cloud platforms, and database management. My interests 
+                        include building scalable APIs, working with cloud infrastructure, and exploring new technologies 
+                        that can solve real-world problems. I'm particularly drawn to AWS services and modern backend frameworks.
+                    </p>
+                    <p class="text-gray-300 mb-6 leading-relaxed">
+                        When I'm not coding, you can find me participating in coding challenges, contributing to open-source 
+                        projects, or learning new technologies. I believe in continuous learning and staying updated with 
+                        the latest industry trends.
+                    </p>
+                    <div class="flex flex-wrap gap-4">
+                        <div class="flex items-center text-gray-300">
+                            <i class="fas fa-map-marker-alt mr-2 text-sky-400"></i>
+                            <span>Pune, Maharashtra</span>
+                        </div>
+                        <div class="flex items-center text-gray-300">
+                            <i class="fas fa-graduation-cap mr-2 text-sky-400"></i>
+                            <span>Final Year B.E Computer Engineering</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="grid grid-cols-2 gap-6 fade-in-right">
+                    <div class="bg-slate-700 p-6 rounded-lg text-center">
+                        <i class="fas fa-server text-3xl text-sky-400 mb-4"></i>
+                        <h4 class="font-semibold text-gray-100 mb-2">Backend Development</h4>
+                        <p class="text-gray-300 text-sm">Building robust APIs and server-side solutions</p>
+                    </div>
+                    <div class="bg-slate-700 p-6 rounded-lg text-center">
+                        <i class="fas fa-cloud text-3xl text-sky-400 mb-4"></i>
+                        <h4 class="font-semibold text-gray-100 mb-2">Cloud Technologies</h4>
+                        <p class="text-gray-300 text-sm">AWS, Azure, and Google Cloud Platform</p>
+                    </div>
+                    <div class="bg-slate-700 p-6 rounded-lg text-center">
+                        <i class="fas fa-database text-3xl text-sky-400 mb-4"></i>
+                        <h4 class="font-semibold text-gray-100 mb-2">Database Management</h4>
+                        <p class="text-gray-300 text-sm">SQL, PostgreSQL, and data modeling</p>
+                    </div>
+                    <div class="bg-slate-700 p-6 rounded-lg text-center">
+                        <i class="fas fa-code text-3xl text-sky-400 mb-4"></i>
+                        <h4 class="font-semibold text-gray-100 mb-2">Programming</h4>
+                        <p class="text-gray-300 text-sm">Python, Java, C++, and modern frameworks</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="py-20 bg-slate-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-100 mb-4">Education</h2>
+                <div class="w-24 h-1 bg-sky-400 mx-auto"></div>
+            </div>
+            <div class="max-w-4xl mx-auto">
+                <div class="timeline">
+                    <div class="timeline-item stagger-1">
+                        <div class="timeline-content">
+                            <div class="timeline-header">
+                                <h3 class="timeline-title">B.E Computer Engineering</h3>
+                                <span class="timeline-company">Dr. D. Y. Patil Institute of Technology, Pune</span>
+                                <span class="timeline-date">Sept 2022 – June 2026</span>
+                            </div>
+                            <p class="timeline-description">
+                                Currently pursuing Computer Engineering with a focus on backend development, 
+                                cloud technologies, and scalable systems.
+                            </p>
+                            <ul class="timeline-achievements">
+                                <li>CGPA: 7.22</li>
+                                <li>Specializing in backend development and cloud technologies</li>
+                                <li>Active participation in coding competitions and hackathons</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item stagger-2">
+                        <div class="timeline-content">
+                            <div class="timeline-header">
+                                <h3 class="timeline-title">Higher Secondary Certificate (HSC)</h3>
+                                <span class="timeline-company">Bharat English School and Jr. College</span>
+                                <span class="timeline-date">2020 - 2022</span>
+                            </div>
+                            <p class="timeline-description">
+                                Completed higher secondary education with focus on science and mathematics.
+                            </p>
+                            <ul class="timeline-achievements">
+                                <li>Percentage: 65.38%</li>
+                                <li>Science stream with Computer Science</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item stagger-3">
+                        <div class="timeline-content">
+                            <div class="timeline-header">
+                                <h3 class="timeline-title">Secondary School Certificate (SSC)</h3>
+                                <span class="timeline-company">Madhyamik Vidyalay</span>
+                                <span class="timeline-date">2019 - 2020</span>
+                            </div>
+                            <p class="timeline-description">
+                                Completed secondary education with excellent academic performance.
+                            </p>
+                            <ul class="timeline-achievements">
+                                <li>Percentage: 90.40%</li>
+                                <li>Strong foundation in mathematics and science</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-20 bg-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-100 mb-4">Technical Skills</h2>
+                <div class="w-24 h-1 bg-sky-400 mx-auto"></div>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="bg-slate-700 p-8 rounded-lg shadow-sm fade-in-up stagger-1">
+                    <h3 class="text-xl font-semibold text-gray-100 mb-6 flex items-center">
+                        <i class="fas fa-code mr-3 text-sky-400"></i>
+                        Languages
+                    </h3>
+                    <div class="space-y-4">
+                        <div class="skill-item">
+                            <span class="skill-name">Python</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 85%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Java</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 80%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">C++</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 75%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">SQL</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 82%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-slate-700 p-8 rounded-lg shadow-sm">
+                    <h3 class="text-xl font-semibold text-gray-100 mb-6 flex items-center">
+                        <i class="fas fa-tools mr-3 text-sky-400"></i>
+                        Developer Tools
+                    </h3>
+                    <div class="space-y-4">
+                        <div class="skill-item">
+                            <span class="skill-name">VS Code</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 90%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Eclipse</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 75%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Google Cloud Platform</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 70%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-slate-700 p-8 rounded-lg shadow-sm">
+                    <h3 class="text-xl font-semibold text-gray-100 mb-6 flex items-center">
+                        <i class="fas fa-cloud mr-3 text-sky-400"></i>
+                        Cloud Platforms
+                    </h3>
+                    <div class="space-y-4">
+                        <div class="skill-item">
+                            <span class="skill-name">AWS</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 75%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Azure</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 60%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Google Cloud</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 65%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-slate-700 p-8 rounded-lg shadow-sm">
+                    <h3 class="text-xl font-semibold text-gray-100 mb-6 flex items-center">
+                        <i class="fas fa-cogs mr-3 text-sky-400"></i>
+                        DevOps & Others
+                    </h3>
+                    <div class="space-y-4">
+                        <div class="skill-item">
+                            <span class="skill-name">Git & GitHub</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 85%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Bash</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 70%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Docker</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 60%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Computer Networks</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 75%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-20 bg-slate-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-100 mb-4">Featured Projects</h2>
+                <div class="w-24 h-1 bg-sky-400 mx-auto"></div>
+            </div>
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- Project 1 -->
+                <div class="project-card fade-in-left stagger-1">
+                    <div class="project-image">
+                        <img src="Api Management.jpg" alt="API Management Platform">
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">API Management Platform</h3>
+                        <p class="project-description">
+                            An open-source platform for API key management with comprehensive analytics, 
+                            real-time usage monitoring, and quota management capabilities.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Node.js</span>
+                            <span class="tech-tag">TypeScript</span>
+                            <span class="tech-tag">Redis</span>
+                            <span class="tech-tag">PostgreSQL</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-link">
+                                <i class="fab fa-github mr-2"></i>
+                                Code
+                            </a>
+                            <a href="#" class="project-link">
+                                <i class="fas fa-external-link-alt mr-2"></i>
+                                Live Demo
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card fade-in-right stagger-2">
+                    <div class="project-image">
+                        <img src="AWS Autoscaling.jpg" alt="AWS Autoscaling">
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Autoscaling of Web Application on AWS</h3>
+                        <p class="project-description">
+                            Implemented scalable AWS web application deployment with CloudFormation, 
+                            Auto Scaling groups, CloudWatch monitoring, and health checks.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">AWS</span>
+                            <span class="tech-tag">CloudFormation</span>
+                            <span class="tech-tag">Auto Scaling</span>
+                            <span class="tech-tag">CloudWatch</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-link">
+                                <i class="fab fa-github mr-2"></i>
+                                Code
+                            </a>
+                            <a href="#" class="project-link">
+                                <i class="fas fa-external-link-alt mr-2"></i>
+                                Documentation
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Achievements Section -->
+    <section id="achievements" class="py-20 bg-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-100 mb-4">Certifications & Achievements</h2>
+                <div class="w-24 h-1 bg-sky-400 mx-auto"></div>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-slate-700 p-8 rounded-lg text-center hover-lift">
+                    <i class="fas fa-certificate text-4xl text-sky-400 mb-4"></i>
+                    <h3 class="text-xl font-semibold text-gray-100 mb-3">DSA with Java</h3>
+                    <p class="text-gray-300">Apna College</p>
+                    <p class="text-sm text-gray-400 mt-2">Comprehensive Data Structures and Algorithms course</p>
+                </div>
+                
+                <div class="bg-slate-700 p-8 rounded-lg text-center hover-lift">
+                    <i class="fab fa-aws text-4xl text-sky-400 mb-4"></i>
+                    <h3 class="text-xl font-semibold text-gray-100 mb-3">AWS Cloud Essentials</h3>
+                    <p class="text-gray-300">AWS</p>
+                    <p class="text-sm text-gray-400 mt-2">Fundamental AWS cloud computing concepts</p>
+                </div>
+                
+                <div class="bg-slate-700 p-8 rounded-lg text-center hover-lift">
+                    <i class="fas fa-trophy text-4xl text-sky-400 mb-4"></i>
+                    <h3 class="text-xl font-semibold text-gray-100 mb-3">100DaysOfCode LeetCode</h3>
+                    <p class="text-gray-300">LeetCode Challenge</p>
+                    <p class="text-sm text-gray-400 mt-2">Consistent coding practice and problem-solving</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-slate-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-100 mb-4 glow-animation slide-in-top">Get In Touch</h2>
+                <div class="w-24 h-1 bg-sky-400 mx-auto mb-4 glow-animation"></div>
+                <p class="text-gray-300 mt-4 max-w-2xl mx-auto fade-in-up stagger-1">
+                    I'm always interested in new opportunities and exciting projects. 
+                    Feel free to reach out if you'd like to work together or just want to say hello!
+                </p>
+            </div>
+            <div class="grid md:grid-cols-2 gap-12 items-center justify-center">
+                <div class="fade-in-left stagger-2">
+                    <h3 class="text-2xl font-semibold text-gray-100 mb-6">Contact Information</h3>
+                    <div class="space-y-4">
+                        <div class="flex items-center">
+                            <i class="fas fa-envelope text-sky-400 mr-4 text-xl"></i>
+                            <div>
+                                <p class="font-medium text-gray-100">Email</p>
+                                <p class="text-gray-300">amitshelke499@gmail.com</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-phone text-sky-400 mr-4 text-xl"></i>
+                            <div>
+                                <p class="font-medium text-gray-100">Phone</p>
+                                <p class="text-gray-300">+91-7558782957</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-map-marker-alt text-sky-400 mr-4 text-xl"></i>
+                            <div>
+                                <p class="font-medium text-gray-100">Location</p>
+                                <p class="text-gray-300">Pune, Maharashtra, India</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mt-8">
+                        <h4 class="text-lg font-semibold text-gray-100 mb-4">Connect With Me</h4>
+                        <div class="flex space-x-4 fade-in-up stagger-3">
+                            <a href="https://github.com/Amit-Shelke" target="_blank" class="social-link glow-animation">
+                                <i class="fab fa-github"></i>
+                            </a>
+                            <a href="https://linkedin.com/in/amitshelke" target="_blank" class="social-link glow-animation">
+                                <i class="fab fa-linkedin"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="fade-in-right stagger-3">
+                    <form class="contact-form" id="contact-form">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+                            <div class="flex flex-col w-full">
+                                <label for="name" class="form-label mb-2">Name</label>
+                                <input type="text" id="name" name="name" class="form-input w-full" required>
+                            </div>
+                            <div class="flex flex-col w-full">
+                                <label for="email" class="form-label mb-2">Email</label>
+                                <input type="email" id="email" name="email" class="form-input w-full" required>
+                            </div>
+                        </div>
+                        <div class="mb-6 flex flex-col w-full">
+                            <label for="subject" class="form-label mb-2">Subject</label>
+                            <input type="text" id="subject" name="subject" class="form-input w-full" required>
+                        </div>
+                        <div class="mb-6 flex flex-col w-full">
+                            <label for="message" class="form-label mb-2">Message</label>
+                            <textarea id="message" name="message" rows="5" class="form-textarea w-full" required></textarea>
+                        </div>
+                        <button type="submit" class="btn-primary w-full glow-animation pulse-animation">
+                            <i class="fas fa-paper-plane mr-2"></i>
+                            Send Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-950 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center">
+                <h3 class="text-2xl font-bold mb-4">Amit Shelke</h3>
+                <p class="text-gray-400 mb-6">
+                    Final Year B.E Computer Engineering Student | Aspiring Backend Developer
+                </p>
+                <div class="flex justify-center space-x-6 mb-8">
+                    <a href="https://github.com/Amit-Shelke" target="_blank" class="text-gray-400 hover:text-sky-400 transition-colors">
+                        <i class="fab fa-github text-xl"></i>
+                    </a>
+                    <a href="https://linkedin.com/in/amitshelke" target="_blank" class="text-gray-400 hover:text-sky-400 transition-colors">
+                        <i class="fab fa-linkedin text-xl"></i>
+                    </a>
+                </div>
+                <div class="border-t border-slate-800 pt-8">
+                    <p class="text-gray-400">
+                        © 2024 Amit Shelke. All rights reserved.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="back-to-top" class="back-to-top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html> 
